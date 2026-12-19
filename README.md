@@ -20,15 +20,13 @@
 <a id="install-cn"></a>
 ## 一条命令安装
 
-需要 Node.js 和 npx。离线审计只需 Python 3.9+。先检查解压后的 [SKILL.md](SKILL.md) 和[脚本](scripts/audit-skill.py)。将解压出的 `skill-scout/` 放在目标项目的同级目录，在项目内执行：
+需要 Node.js 和 npx。把仓库链接发给你的 agent 让它装，或者自己跑：
 
 ```sh
-npx skills add ../skill-scout --skill skill-scout -p -a codex --copy
+npx skills add quill7777777/skill-scout
 ```
 
-用其他客户端时替换 `codex`。agent 环境可能自动完成安装，请在运行前确定范围。若客户端没有立即显示技能，刷新技能列表或新开会话。
-
-若按 `quill7777777/skill-scout` 公开发布，核对远程内容后可用 `npx skills add quill7777777/skill-scout --skill skill-scout -p`。此命令是发布模板。当前验收使用本地目录。
+装之前想先审一遍？这正是它干的活：先让你的 agent 读一遍 [SKILL.md](SKILL.md) 和[脚本](scripts/audit-skill.py)，确认没问题再装。离线审计只需 Python 3.9+。agent 环境可能自动完成安装，请在运行前确定范围。若客户端没有立即显示技能，刷新技能列表或新开会话。
 
 <a id="examples-cn"></a>
 ## 三次走查
@@ -95,13 +93,13 @@ Both skip ordinary how-to requests. See the [comparison snapshot](REPORT.md) for
 
 ### Install in one command
 
-Inspect the extracted files first. Place the `skill-scout` folder next to your project. From the project directory, run the following with Node.js and npx available.
+With Node.js and npx available, send this repository link to your agent and let it install, or run it yourself:
 
 ```sh
-npx skills add ../skill-scout --skill skill-scout -p -a codex --copy
+npx skills add quill7777777/skill-scout
 ```
 
-Change the agent name if needed. Some environments do not prompt. Confirm your intended scope before execution. Local installation was tested. The proposed GitHub source is pending publication.
+Want to audit it before installing? That is exactly what it does: have your agent read SKILL.md and scripts/audit-skill.py first. Some environments do not prompt, so confirm your intended scope before execution.
 
 ### Try it
 
